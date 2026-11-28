@@ -1,0 +1,34 @@
+# Environment variables and Streamlit secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local ChromaDB vector storage and user-uploaded PDFs
+chroma_db/
+data/*
+!data/.gitkeep
+
+# Logs, temporary files, and OS/IDE artifacts
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.claude/
